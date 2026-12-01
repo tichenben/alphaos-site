@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-11-30T20:42:05.676Z",
+  "generatedAt": "2026-12-01T13:32:33.634Z",
   "stale": false,
   "sourceStatus": {
     "dexscreener": {
       "status": "ok",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     "defillama": {
       "status": "ok",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     "rpc": {
       "status": "ok",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
     }
   },
   "chainHeads": {
     "ethereum": {
-      "height": 26530554,
-      "observedAt": "2026-11-30T20:42:05.976Z",
+      "height": 26535581,
+      "observedAt": "2026-12-01T13:32:33.912Z",
       "status": "ok"
     },
     "bsc": {
-      "height": 136680067,
-      "observedAt": "2026-11-30T20:42:06.243Z",
+      "height": 136814722,
+      "observedAt": "2026-12-01T13:32:34.217Z",
       "status": "ok"
     },
     "solana": {
-      "height": 475900255,
-      "observedAt": "2026-11-30T20:42:05.938Z",
+      "height": 476183695,
+      "observedAt": "2026-12-01T13:32:34.036Z",
       "status": "ok"
     }
   },
-  "marketIndex": 58,
-  "signalCount": 71,
+  "marketIndex": 64,
+  "signalCount": 100,
   "disclaimer": "Research data only. AlphaOS does not provide financial advice.",
   "opportunities": [
     {
@@ -42,7 +42,7 @@
       "name": "Wildcat Protocol",
       "type": "defi",
       "chain": "Ethereum",
-      "score": 88,
+      "score": 87,
       "risk": {
         "level": "low",
         "reasons": [
@@ -51,32 +51,11 @@
       },
       "summary": "Wildcat Protocol is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$6,586,195.99 TVL",
-        "80.8% TVL change over 7 days"
+        "$6,034,716.7 TVL",
+        "70.67% TVL change over 7 days"
       ],
       "sourceUrl": "https://defillama.com/protocol/wildcat-protocol",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:7092",
-      "kind": "protocol",
-      "name": "Accountable",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 88,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Accountable is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$4,623,305.29 TVL",
-        "69.65% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/accountable",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
       "id": "protocol:1594",
@@ -93,16 +72,16 @@
       },
       "summary": "Symbiosis is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$23,190,848.17 TVL",
-        "141.41% TVL change over 7 days"
+        "$19,291,121.93 TVL",
+        "141.92% TVL change over 7 days"
       ],
       "sourceUrl": "https://defillama.com/protocol/symbiosis",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
-      "id": "protocol:359",
+      "id": "protocol:119",
       "kind": "protocol",
-      "name": "Frax",
+      "name": "SushiSwap",
       "type": "defi",
       "chain": "Ethereum",
       "score": 79,
@@ -112,13 +91,13 @@
           "未发现高优先级风险信号"
         ]
       },
-      "summary": "Frax is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "SushiSwap is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$23,211,686.62 TVL",
-        "10.59% TVL change over 7 days"
+        "$29,370,179.37 TVL",
+        "1.97% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/frax",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/sushiswap",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
       "id": "protocol:2537",
@@ -135,16 +114,58 @@
       },
       "summary": "Flux Finance is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$43,250,732.04 TVL",
+        "$43,262,389.21 TVL",
         "0.07% TVL change over 7 days"
       ],
       "sourceUrl": "https://defillama.com/protocol/flux-finance",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:359",
+      "kind": "protocol",
+      "name": "Frax",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 78,
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "未发现高优先级风险信号"
+        ]
+      },
+      "summary": "Frax is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$23,226,524.24 TVL",
+        "7.98% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/frax",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
       "id": "protocol:4448",
       "kind": "protocol",
       "name": "Superform",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 78,
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "未发现高优先级风险信号"
+        ]
+      },
+      "summary": "Superform is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$11,710,832.96 TVL",
+        "6.91% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/superform",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:4663",
+      "kind": "protocol",
+      "name": "Native Credit Pool",
       "type": "defi",
       "chain": "Ethereum",
       "score": 77,
@@ -154,20 +175,20 @@
           "未发现高优先级风险信号"
         ]
       },
-      "summary": "Superform is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "Native Credit Pool is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$11,542,597.45 TVL",
-        "4.29% TVL change over 7 days"
+        "$18,776,909.81 TVL",
+        "0.47% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/superform",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/native-credit-pool",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
-      "id": "protocol:7539",
+      "id": "protocol:7749",
       "kind": "protocol",
-      "name": "Bitway Earn",
+      "name": "Alchemix V3",
       "type": "defi",
-      "chain": "BNB Chain",
+      "chain": "Ethereum",
       "score": 77,
       "risk": {
         "level": "low",
@@ -175,13 +196,76 @@
           "未发现高优先级风险信号"
         ]
       },
-      "summary": "Bitway Earn is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "Alchemix V3 is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$31,495,096.23 TVL",
-        "0.42% TVL change over 7 days"
+        "$31,884,956.15 TVL",
+        "1.1% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/bitway-earn",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/alchemix-v3",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:4606",
+      "kind": "protocol",
+      "name": "YieldNest",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 76,
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "未发现高优先级风险信号"
+        ]
+      },
+      "summary": "YieldNest is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$19,687,154.81 TVL",
+        "0.96% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/yieldnest",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:2611",
+      "kind": "protocol",
+      "name": "Balancer V2",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 75,
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "未发现高优先级风险信号"
+        ]
+      },
+      "summary": "Balancer V2 is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$13,750,114.71 TVL",
+        "3.02% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/balancer-v2",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:6905",
+      "kind": "protocol",
+      "name": "Avant avETH",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 75,
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "未发现高优先级风险信号"
+        ]
+      },
+      "summary": "Avant avETH is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$25,978,739.14 TVL",
+        "12.69% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/avant-aveth",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
       "id": "protocol:9200",
@@ -198,16 +282,37 @@
       },
       "summary": "Exceed Finance exUSDC is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$1,891,127.47 TVL",
+        "$1,891,547.9 TVL",
         "40.88% TVL change over 7 days"
       ],
       "sourceUrl": "https://defillama.com/protocol/exceed-finance-exusdc",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
       "id": "protocol:9245",
       "kind": "protocol",
       "name": "Mezzanine",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 75,
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "未发现高优先级风险信号"
+        ]
+      },
+      "summary": "Mezzanine is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$6,685,810.8 TVL",
+        "4.59% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/mezzanine",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:1207",
+      "kind": "protocol",
+      "name": "Across",
       "type": "defi",
       "chain": "Ethereum",
       "score": 74,
@@ -217,18 +322,123 @@
           "未发现高优先级风险信号"
         ]
       },
-      "summary": "Mezzanine is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "Across is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$6,461,382.98 TVL",
-        "1.19% TVL change over 7 days"
+        "$12,175,707.42 TVL",
+        "2.15% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/mezzanine",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/across",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
-      "id": "protocol:6905",
+      "id": "protocol:7301",
       "kind": "protocol",
-      "name": "Avant avETH",
+      "name": "STKESOL by SOL Strategies",
+      "type": "defi",
+      "chain": "Solana",
+      "score": 74,
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "未发现高优先级风险信号"
+        ]
+      },
+      "summary": "STKESOL by SOL Strategies is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$40,132,281.84 TVL",
+        "5.11% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/stkesol-by-sol-strategies",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:2950",
+      "kind": "protocol",
+      "name": "Origin Ether",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 73,
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "未发现高优先级风险信号"
+        ]
+      },
+      "summary": "Origin Ether is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$39,843,545.78 TVL",
+        "2.91% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/origin-ether",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:5131",
+      "kind": "protocol",
+      "name": "Treehouse Protocol",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 73,
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "未发现高优先级风险信号"
+        ]
+      },
+      "summary": "Treehouse Protocol is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$45,566,948.02 TVL",
+        "1.39% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/treehouse-protocol",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:5280",
+      "kind": "protocol",
+      "name": "Origin ARM",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 73,
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "未发现高优先级风险信号"
+        ]
+      },
+      "summary": "Origin ARM is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$9,445,403.23 TVL",
+        "2.58% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/origin-arm",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:7329",
+      "kind": "protocol",
+      "name": "Fira",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 73,
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "未发现高优先级风险信号"
+        ]
+      },
+      "summary": "Fira is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$23,025,970.03 TVL",
+        "7.79% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/fira",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:278",
+      "kind": "protocol",
+      "name": "Ankr",
       "type": "defi",
       "chain": "Ethereum",
       "score": 72,
@@ -238,18 +448,81 @@
           "未发现高优先级风险信号"
         ]
       },
-      "summary": "Avant avETH is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "Ankr is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$24,879,464.79 TVL",
-        "3.76% TVL change over 7 days"
+        "$17,505,767.81 TVL",
+        "0.52% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/avant-aveth",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/ankr",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
-      "id": "protocol:7329",
+      "id": "protocol:3344",
       "kind": "protocol",
-      "name": "Fira",
+      "name": "fx Protocol",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 71,
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "未发现高优先级风险信号"
+        ]
+      },
+      "summary": "fx Protocol is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$34,474,490.86 TVL",
+        "5.43% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/fx-protocol",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:5294",
+      "kind": "protocol",
+      "name": "Kyros",
+      "type": "defi",
+      "chain": "Solana",
+      "score": 71,
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "未发现高优先级风险信号"
+        ]
+      },
+      "summary": "Kyros is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$10,351,671.97 TVL",
+        "9.11% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/kyros",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:6648",
+      "kind": "protocol",
+      "name": "Hylo LSTs",
+      "type": "defi",
+      "chain": "Solana",
+      "score": 71,
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "未发现高优先级风险信号"
+        ]
+      },
+      "summary": "Hylo LSTs is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$15,071,586.16 TVL",
+        "5.83% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/hylo-lsts",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:2832",
+      "kind": "protocol",
+      "name": "Bedrock uniETH",
       "type": "defi",
       "chain": "Ethereum",
       "score": 70,
@@ -259,34 +532,76 @@
           "未发现高优先级风险信号"
         ]
       },
-      "summary": "Fira is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "Bedrock uniETH is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$21,363,939.98 TVL",
-        "0.02% TVL change over 7 days"
+        "$17,595,144.99 TVL",
+        "1.86% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/fira",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/bedrock-unieth",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
-      "id": "protocol:2867",
+      "id": "protocol:4088",
       "kind": "protocol",
-      "name": "Ensuro",
+      "name": "Puffer Stake",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 70,
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "未发现高优先级风险信号"
+        ]
+      },
+      "summary": "Puffer Stake is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$16,881,558.78 TVL",
+        "1.16% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/puffer-stake",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:2454",
+      "kind": "protocol",
+      "name": "GETH",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 69,
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "未发现高优先级风险信号"
+        ]
+      },
+      "summary": "GETH is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$13,116,821.56 TVL",
+        "1.83% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/geth",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:1995",
+      "kind": "protocol",
+      "name": "Bancor V3",
       "type": "defi",
       "chain": "Ethereum",
       "score": 68,
       "risk": {
-        "level": "medium",
+        "level": "low",
         "reasons": [
-          "存在需要进一步核验的风险信号"
+          "未发现高优先级风险信号"
         ]
       },
-      "summary": "Ensuro is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "Bancor V3 is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$2,553,238.22 TVL",
-        "16.41% TVL change over 7 days"
+        "$10,370,338.33 TVL",
+        "2.66% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/ensuro",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/bancor-v3",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
       "id": "protocol:6216",
@@ -303,11 +618,95 @@
       },
       "summary": "Revert Lend is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$13,435,103.83 TVL",
-        "185.64% TVL change over 7 days"
+        "$13,971,263.17 TVL",
+        "201.13% TVL change over 7 days"
       ],
       "sourceUrl": "https://defillama.com/protocol/revert-lend",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:2867",
+      "kind": "protocol",
+      "name": "Ensuro",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 67,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Ensuro is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$2,553,157.91 TVL",
+        "13.85% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/ensuro",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:4994",
+      "kind": "protocol",
+      "name": "Bonk Staked SOL",
+      "type": "defi",
+      "chain": "Solana",
+      "score": 67,
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "未发现高优先级风险信号"
+        ]
+      },
+      "summary": "Bonk Staked SOL is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$5,439,771.97 TVL",
+        "4.73% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/bonk-staked-sol",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:334",
+      "kind": "protocol",
+      "name": "MDEX",
+      "type": "defi",
+      "chain": "BNB Chain",
+      "score": 66,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "MDEX is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$1,235,806.48 TVL",
+        "0.89% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/mdex",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:6085",
+      "kind": "protocol",
+      "name": "Save SOL",
+      "type": "defi",
+      "chain": "Solana",
+      "score": 66,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Save SOL is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$4,873,337.05 TVL",
+        "4.61% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/save-sol",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
       "id": "protocol:7425",
@@ -324,11 +723,11 @@
       },
       "summary": "Royco V2 is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$5,448,276.51 TVL",
-        "1.66% TVL change over 7 days"
+        "$5,466,235.66 TVL",
+        "2.73% TVL change over 7 days"
       ],
       "sourceUrl": "https://defillama.com/protocol/royco-v2",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
       "id": "protocol:6864",
@@ -345,11 +744,11 @@
       },
       "summary": "mStable V2 is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$5,143,845.51 TVL",
+        "$5,143,841.88 TVL",
         "0.15% TVL change over 7 days"
       ],
       "sourceUrl": "https://defillama.com/protocol/mstable-v2",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
       "id": "protocol:7889",
@@ -366,11 +765,53 @@
       },
       "summary": "Flex is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$3,013,278.52 TVL",
-        "76.16% TVL change over 7 days"
+        "$3,125,360.27 TVL",
+        "55.34% TVL change over 7 days"
       ],
       "sourceUrl": "https://defillama.com/protocol/flex",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:3171",
+      "kind": "protocol",
+      "name": "Kinza Finance",
+      "type": "defi",
+      "chain": "BNB Chain",
+      "score": 64,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Kinza Finance is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$1,893,817.18 TVL",
+        "1.63% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/kinza-finance",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:6082",
+      "kind": "protocol",
+      "name": "Stakingverse",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 64,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Stakingverse is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$3,782,596.49 TVL",
+        "0.05% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/stakingverse",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
       "id": "protocol:8076",
@@ -387,16 +828,16 @@
       },
       "summary": "Jupiter Offerbook is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$2,765,915.05 TVL",
-        "50.19% TVL change over 7 days"
+        "$2,870,141.23 TVL",
+        "49.22% TVL change over 7 days"
       ],
       "sourceUrl": "https://defillama.com/protocol/jupiter-offerbook",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
-      "id": "protocol:151",
+      "id": "protocol:6251",
       "kind": "protocol",
-      "name": "Rhino.fi",
+      "name": "Yearn Curating",
       "type": "defi",
       "chain": "Ethereum",
       "score": 63,
@@ -406,18 +847,60 @@
           "存在需要进一步核验的风险信号"
         ]
       },
-      "summary": "Rhino.fi is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "Yearn Curating is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$1,799,636.86 TVL",
-        "66.32% TVL change over 7 days"
+        "$38,048,043.89 TVL",
+        "19.13% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/rhino.fi",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/yearn-curating",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
-      "id": "protocol:5599",
+      "id": "protocol:6471",
       "kind": "protocol",
-      "name": "Grvt Bridge",
+      "name": "Stronghold Staked SOL",
+      "type": "defi",
+      "chain": "Solana",
+      "score": 63,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Stronghold Staked SOL is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$2,021,007.06 TVL",
+        "4.64% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/stronghold-staked-sol",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:7313",
+      "kind": "protocol",
+      "name": "Lantern Staked SOL",
+      "type": "defi",
+      "chain": "Solana",
+      "score": 63,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Lantern Staked SOL is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$1,774,835.04 TVL",
+        "4.86% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/lantern-staked-sol",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:9326",
+      "kind": "protocol",
+      "name": "Privacy Pools V2",
       "type": "defi",
       "chain": "Ethereum",
       "score": 63,
@@ -427,18 +910,18 @@
           "存在需要进一步核验的风险信号"
         ]
       },
-      "summary": "Grvt Bridge is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "Privacy Pools V2 is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$45,292,901.65 TVL",
-        "14.5% TVL change over 7 days"
+        "$1,248,115.11 TVL",
+        "52.64% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/grvt-bridge",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/privacy-pools-v2",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
-      "id": "protocol:5305",
+      "id": "protocol:5814",
       "kind": "protocol",
-      "name": "Synatra",
+      "name": "Pico Staked SOL",
       "type": "defi",
       "chain": "Solana",
       "score": 62,
@@ -448,13 +931,13 @@
           "存在需要进一步核验的风险信号"
         ]
       },
-      "summary": "Synatra is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "Pico Staked SOL is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$3,012,818.58 TVL",
-        "42.42% TVL change over 7 days"
+        "$1,333,771.77 TVL",
+        "4.51% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/synatra",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/pico-staked-sol",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
       "id": "protocol:7897",
@@ -471,16 +954,16 @@
       },
       "summary": "BTCD is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$1,798,555.68 TVL",
-        "0.51% TVL change over 7 days"
+        "$1,806,679.87 TVL",
+        "1.24% TVL change over 7 days"
       ],
       "sourceUrl": "https://defillama.com/protocol/btcd",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
-      "id": "protocol:7808",
+      "id": "protocol:7464",
       "kind": "protocol",
-      "name": "Monolith Market",
+      "name": "Usual ETH0",
       "type": "defi",
       "chain": "Ethereum",
       "score": 61,
@@ -490,55 +973,76 @@
           "存在需要进一步核验的风险信号"
         ]
       },
-      "summary": "Monolith Market is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "Usual ETH0 is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$9,810,370.46 TVL",
-        "25.23% TVL change over 7 days"
+        "$1,669,032.71 TVL",
+        "6.77% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/monolith-market",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/usual-eth0",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
-      "id": "protocol:8306",
+      "id": "protocol:1864",
       "kind": "protocol",
-      "name": "Metric V1",
+      "name": "Team Finance",
       "type": "defi",
       "chain": "Ethereum",
-      "score": 61,
+      "score": 60,
       "risk": {
         "level": "medium",
         "reasons": [
           "存在需要进一步核验的风险信号"
         ]
       },
-      "summary": "Metric V1 is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "Team Finance is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$34,495,726.73 TVL",
-        "6.38% TVL change over 7 days"
+        "$44,412,230.86 TVL",
+        "0.58% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/metric-v1",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/team-finance",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
-      "id": "protocol:9415",
+      "id": "protocol:5266",
       "kind": "protocol",
-      "name": "Swan DAO",
+      "name": "Arrakis Modular",
       "type": "defi",
       "chain": "Ethereum",
-      "score": 61,
+      "score": 60,
       "risk": {
         "level": "medium",
         "reasons": [
           "存在需要进一步核验的风险信号"
         ]
       },
-      "summary": "Swan DAO is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "Arrakis Modular is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$8,745,377.7 TVL",
-        "26.82% TVL change over 7 days"
+        "$47,444,134.3 TVL",
+        "0.68% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/swan-dao",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/arrakis-modular",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:5599",
+      "kind": "protocol",
+      "name": "Grvt Bridge",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 60,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Grvt Bridge is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$45,248,224.05 TVL",
+        "8.06% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/grvt-bridge",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
       "id": "protocol:5722",
@@ -555,16 +1059,163 @@
       },
       "summary": "Exponent Yield Exchange is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$49,011,136.37 TVL",
-        "5.16% TVL change over 7 days"
+        "$49,027,561.23 TVL",
+        "5.82% TVL change over 7 days"
       ],
       "sourceUrl": "https://defillama.com/protocol/exponent-yield-exchange",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
-      "id": "protocol:6284",
+      "id": "protocol:6213",
       "kind": "protocol",
-      "name": "AO Bridge",
+      "name": "Tulipa Capital",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 60,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Tulipa Capital is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$48,252,070.5 TVL",
+        "1.11% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/tulipa-capital",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:7162",
+      "kind": "protocol",
+      "name": "Gate SOL",
+      "type": "defi",
+      "chain": "Solana",
+      "score": 60,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Gate SOL is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$48,994,572.33 TVL",
+        "5.04% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/gate-sol",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:7808",
+      "kind": "protocol",
+      "name": "Monolith Market",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 60,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Monolith Market is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$9,892,594.56 TVL",
+        "23.09% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/monolith-market",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:8306",
+      "kind": "protocol",
+      "name": "Metric V1",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 60,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Metric V1 is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$34,781,182.02 TVL",
+        "4.86% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/metric-v1",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:9415",
+      "kind": "protocol",
+      "name": "Swan DAO",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 60,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Swan DAO is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$8,831,222.42 TVL",
+        "23.94% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/swan-dao",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:2264",
+      "kind": "protocol",
+      "name": "Orderly Bridge",
+      "type": "defi",
+      "chain": "Solana",
+      "score": 59,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Orderly Bridge is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$17,883,843.24 TVL",
+        "3.21% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/orderly-bridge",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:3388",
+      "kind": "protocol",
+      "name": "Sanctum Reserve",
+      "type": "defi",
+      "chain": "Solana",
+      "score": 59,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Sanctum Reserve is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$45,815,910.63 TVL",
+        "4.92% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/sanctum-reserve",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:3781",
+      "kind": "protocol",
+      "name": "Linea Bridge",
       "type": "defi",
       "chain": "Ethereum",
       "score": 59,
@@ -574,13 +1225,76 @@
           "存在需要进一步核验的风险信号"
         ]
       },
-      "summary": "AO Bridge is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "Linea Bridge is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$49,657,728.23 TVL",
-        "4.04% TVL change over 7 days"
+        "$45,246,330.62 TVL",
+        "3.15% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/ao-bridge",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/linea-bridge",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:3787",
+      "kind": "protocol",
+      "name": "Starknet Bridge",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 59,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Starknet Bridge is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$47,047,667.73 TVL",
+        "2.19% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/starknet-bridge",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:5909",
+      "kind": "protocol",
+      "name": "GoPlus Locker V3",
+      "type": "defi",
+      "chain": "BNB Chain",
+      "score": 59,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "GoPlus Locker V3 is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$24,681,463.54 TVL",
+        "2.97% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/goplus-locker-v3",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:6642",
+      "kind": "protocol",
+      "name": "Privacy Cash",
+      "type": "defi",
+      "chain": "Solana",
+      "score": 59,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Privacy Cash is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$1,771,664.12 TVL",
+        "28.84% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/privacy-cash",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
       "id": "protocol:7923",
@@ -597,11 +1311,11 @@
       },
       "summary": "3F is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$39,607,973.87 TVL",
-        "4.75% TVL change over 7 days"
+        "$39,642,034.2 TVL",
+        "4.84% TVL change over 7 days"
       ],
       "sourceUrl": "https://defillama.com/protocol/3f",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
       "id": "protocol:8215",
@@ -618,16 +1332,58 @@
       },
       "summary": "Exponent Risk Tranching is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$17,652,747.57 TVL",
-        "12.27% TVL change over 7 days"
+        "$17,655,928.2 TVL",
+        "13.51% TVL change over 7 days"
       ],
       "sourceUrl": "https://defillama.com/protocol/exponent-risk-tranching",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
-      "id": "protocol:7217",
+      "id": "protocol:8449",
       "kind": "protocol",
-      "name": "JupUSD",
+      "name": "Wise Token",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 59,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Wise Token is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$48,502,986.9 TVL",
+        "1.46% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/wise-token",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:9172",
+      "kind": "protocol",
+      "name": "Aero Basic",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 59,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Aero Basic is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$48,320,731.95 TVL",
+        "3.16% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/aero-basic",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:2223",
+      "kind": "protocol",
+      "name": "Meteora vaults",
       "type": "defi",
       "chain": "Solana",
       "score": 58,
@@ -637,18 +1393,312 @@
           "存在需要进一步核验的风险信号"
         ]
       },
-      "summary": "JupUSD is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "Meteora vaults is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$40,498,534.75 TVL",
-        "2.73% TVL change over 7 days"
+        "$37,687,734.94 TVL",
+        "2.36% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/jupusd",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/meteora-vaults",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
-      "id": "protocol:6251",
+      "id": "protocol:2608",
       "kind": "protocol",
-      "name": "Yearn Curating",
+      "name": "Streamflow",
+      "type": "defi",
+      "chain": "Solana",
+      "score": 58,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Streamflow is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$9,146,504.62 TVL",
+        "10.22% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/streamflow",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:4223",
+      "kind": "protocol",
+      "name": "Ring Few",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 58,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Ring Few is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$22,932,583.03 TVL",
+        "3.13% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/ring-few",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:4238",
+      "kind": "protocol",
+      "name": "Zircuit Staking",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 58,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Zircuit Staking is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$40,990,854.02 TVL",
+        "1.71% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/zircuit-staking",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:4602",
+      "kind": "protocol",
+      "name": "vfat.io",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 58,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "vfat.io is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$23,191,977.9 TVL",
+        "0.75% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/vfat.io",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:4822",
+      "kind": "protocol",
+      "name": "Apex Omni",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 58,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Apex Omni is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$24,702,756.53 TVL",
+        "0.06% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/apex-omni",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:4922",
+      "kind": "protocol",
+      "name": "PumpBTC",
+      "type": "defi",
+      "chain": "BNB Chain",
+      "score": 58,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "PumpBTC is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$21,031,617.88 TVL",
+        "1.69% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/pumpbtc",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:5330",
+      "kind": "protocol",
+      "name": "Bitget SOL",
+      "type": "defi",
+      "chain": "Solana",
+      "score": 58,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Bitget SOL is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$32,099,639.9 TVL",
+        "5.06% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/bitget-sol",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:5513",
+      "kind": "protocol",
+      "name": "Ink Bridge",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 58,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Ink Bridge is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$39,114,077.9 TVL",
+        "0.99% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/ink-bridge",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:5558",
+      "kind": "protocol",
+      "name": "Aster asBNB",
+      "type": "defi",
+      "chain": "BNB Chain",
+      "score": 58,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Aster asBNB is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$45,146,710.57 TVL",
+        "1.81% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/aster-asbnb",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:5772",
+      "kind": "protocol",
+      "name": "Unichain Bridge",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 58,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Unichain Bridge is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$34,062,501.15 TVL",
+        "4.68% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/unichain-bridge",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:6493",
+      "kind": "protocol",
+      "name": "Hylo Protocol",
+      "type": "defi",
+      "chain": "Solana",
+      "score": 58,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Hylo Protocol is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$26,818,291.23 TVL",
+        "5.54% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/hylo-protocol",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:6570",
+      "kind": "protocol",
+      "name": "Templar Lending",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 58,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Templar Lending is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$24,576,231.62 TVL",
+        "1.95% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/templar-lending",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:6914",
+      "kind": "protocol",
+      "name": "UltraYield Curator",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 58,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "UltraYield Curator is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$37,947,336.82 TVL",
+        "1.67% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/ultrayield-curator",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:385",
+      "kind": "protocol",
+      "name": "Meteora DAMM V1",
+      "type": "defi",
+      "chain": "Solana",
+      "score": 57,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Meteora DAMM V1 is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$38,152,476.05 TVL",
+        "0.55% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/meteora-damm-v1",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:4411",
+      "kind": "protocol",
+      "name": "River Omni-CDP",
       "type": "defi",
       "chain": "Ethereum",
       "score": 57,
@@ -658,13 +1708,55 @@
           "存在需要进一步核验的风险信号"
         ]
       },
-      "summary": "Yearn Curating is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "River Omni-CDP is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$32,687,740 TVL",
-        "0.1% TVL change over 7 days"
+        "$15,626,007.57 TVL",
+        "1.51% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/yearn-curating",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/river-omni-cdp",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:7208",
+      "kind": "protocol",
+      "name": "Definity Staked SOL",
+      "type": "defi",
+      "chain": "Solana",
+      "score": 57,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Definity Staked SOL is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$23,343,393.33 TVL",
+        "4.54% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/definity-staked-sol",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:8009",
+      "kind": "protocol",
+      "name": "Curve LlamaLend V2",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 57,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Curve LlamaLend V2 is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$27,106,180.79 TVL",
+        "2.27% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/curve-llamalend-v2",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
       "id": "protocol:8308",
@@ -681,18 +1773,18 @@
       },
       "summary": "Jupiter Lend DEX is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$34,616,457.21 TVL",
-        "0.04% TVL change over 7 days"
+        "$34,651,969.67 TVL",
+        "0.18% TVL change over 7 days"
       ],
       "sourceUrl": "https://defillama.com/protocol/jupiter-lend-dex",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
-      "id": "protocol:2608",
+      "id": "protocol:146",
       "kind": "protocol",
-      "name": "Streamflow",
+      "name": "DODO AMM",
       "type": "defi",
-      "chain": "Solana",
+      "chain": "BNB Chain",
       "score": 56,
       "risk": {
         "level": "medium",
@@ -700,18 +1792,60 @@
           "存在需要进一步核验的风险信号"
         ]
       },
-      "summary": "Streamflow is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "DODO AMM is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$8,900,045.76 TVL",
-        "2.42% TVL change over 7 days"
+        "$14,185,726.01 TVL",
+        "1.42% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/streamflow",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/dodo-amm",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
-      "id": "protocol:7461",
+      "id": "protocol:1901",
       "kind": "protocol",
-      "name": "Spectra MetaVaults Outside V2",
+      "name": "DxSale",
+      "type": "defi",
+      "chain": "BNB Chain",
+      "score": 56,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "DxSale is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$14,373,242 TVL",
+        "1.1% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/dxsale",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:3043",
+      "kind": "protocol",
+      "name": "Steer Protocol",
+      "type": "defi",
+      "chain": "BNB Chain",
+      "score": 56,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Steer Protocol is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$12,671,291.5 TVL",
+        "0.69% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/steer-protocol",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:3499",
+      "kind": "protocol",
+      "name": "Ekubo",
       "type": "defi",
       "chain": "Ethereum",
       "score": 56,
@@ -721,13 +1855,181 @@
           "存在需要进一步核验的风险信号"
         ]
       },
-      "summary": "Spectra MetaVaults Outside V2 is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "Ekubo is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$5,343,678.92 TVL",
-        "17.8% TVL change over 7 days"
+        "$20,127,552.52 TVL",
+        "3.95% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/spectra-metavaults-outside-v2",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/ekubo",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:3948",
+      "kind": "protocol",
+      "name": "Chain Fusion",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 56,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Chain Fusion is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$18,594,565.32 TVL",
+        "3.18% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/chain-fusion",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:4846",
+      "kind": "protocol",
+      "name": "D2 Finance",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 56,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "D2 Finance is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$22,253,884.38 TVL",
+        "3.41% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/d2-finance",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:5232",
+      "kind": "protocol",
+      "name": "SuiBridge",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 56,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "SuiBridge is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$22,798,546.24 TVL",
+        "0.72% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/suibridge",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:5351",
+      "kind": "protocol",
+      "name": "Mantle Restaking",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 56,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Mantle Restaking is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$27,270,707.18 TVL",
+        "0.07% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/mantle-restaking",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:5397",
+      "kind": "protocol",
+      "name": "Bitlayer YBTC Family",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 56,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Bitlayer YBTC Family is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$24,495,508.21 TVL",
+        "2.4% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/bitlayer-ybtc-family",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:5996",
+      "kind": "protocol",
+      "name": "Jito Restaking",
+      "type": "defi",
+      "chain": "Solana",
+      "score": 56,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Jito Restaking is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$13,102,158.67 TVL",
+        "7.2% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/jito-restaking",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:6731",
+      "kind": "protocol",
+      "name": "Adrastea Validator",
+      "type": "defi",
+      "chain": "Solana",
+      "score": 56,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Adrastea Validator is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$19,265,048.46 TVL",
+        "2.59% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/adrastea-validator",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:7078",
+      "kind": "protocol",
+      "name": "GoldFinger",
+      "type": "defi",
+      "chain": "BNB Chain",
+      "score": 56,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "GoldFinger is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$23,533,594.75 TVL",
+        "0.02% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/goldfinger",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
       "id": "protocol:7592",
@@ -744,11 +2046,32 @@
       },
       "summary": "Phoenix Perp is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$23,767,231.07 TVL",
-        "0.74% TVL change over 7 days"
+        "$23,663,881.13 TVL",
+        "0.57% TVL change over 7 days"
       ],
       "sourceUrl": "https://defillama.com/protocol/phoenix-perp",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:8548",
+      "kind": "protocol",
+      "name": "August Digital",
+      "type": "defi",
+      "chain": "Ethereum",
+      "score": 56,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "August Digital is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$27,229,466.35 TVL",
+        "0.43% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/august-digital",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
       "id": "protocol:8562",
@@ -765,18 +2088,39 @@
       },
       "summary": "Waterline is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$21,904,961.71 TVL",
-        "0.93% TVL change over 7 days"
+        "$22,317,759.72 TVL",
+        "1.45% TVL change over 7 days"
       ],
       "sourceUrl": "https://defillama.com/protocol/waterline",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "observedAt": "2026-12-01T13:32:33.634Z"
     },
     {
-      "id": "protocol:6203",
+      "id": "protocol:8666",
       "kind": "protocol",
-      "name": "Hakutora",
+      "name": "Japan Staked SOL",
       "type": "defi",
-      "chain": "Ethereum",
+      "chain": "Solana",
+      "score": 56,
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "存在需要进一步核验的风险信号"
+        ]
+      },
+      "summary": "Japan Staked SOL is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "evidence": [
+        "$18,731,814.44 TVL",
+        "4.78% TVL change over 7 days"
+      ],
+      "sourceUrl": "https://defillama.com/protocol/japan-staked-sol",
+      "observedAt": "2026-12-01T13:32:33.634Z"
+    },
+    {
+      "id": "protocol:2405",
+      "kind": "protocol",
+      "name": "FlokiFi Locker",
+      "type": "defi",
+      "chain": "BNB Chain",
       "score": 55,
       "risk": {
         "level": "medium",
@@ -784,748 +2128,13 @@
           "存在需要进一步核验的风险信号"
         ]
       },
-      "summary": "Hakutora is a growing DeFi protocol with verifiable TVL and yield evidence.",
+      "summary": "FlokiFi Locker is a growing DeFi protocol with verifiable TVL and yield evidence.",
       "evidence": [
-        "$15,602,192.19 TVL",
-        "1.88% TVL change over 7 days"
+        "$9,033,033.54 TVL",
+        "1.97% TVL change over 7 days"
       ],
-      "sourceUrl": "https://defillama.com/protocol/hakutora",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:9326",
-      "kind": "protocol",
-      "name": "Privacy Pools V2",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 55,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Privacy Pools V2 is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$1,125,341.99 TVL",
-        "24.73% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/privacy-pools-v2",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:5129",
-      "kind": "protocol",
-      "name": "Predict Fun",
-      "type": "defi",
-      "chain": "BNB Chain",
-      "score": 54,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Predict Fun is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$8,476,004.04 TVL",
-        "7.89% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/predict-fun",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:5732",
-      "kind": "protocol",
-      "name": "SX Rollup Bridge",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 54,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "SX Rollup Bridge is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$14,101,443.66 TVL",
-        "0.05% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/sx-rollup-bridge",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:7418",
-      "kind": "protocol",
-      "name": "Paimon",
-      "type": "defi",
-      "chain": "BNB Chain",
-      "score": 54,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Paimon is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$14,131,338.21 TVL",
-        "0.04% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/paimon",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:8148",
-      "kind": "protocol",
-      "name": "NUVA",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 54,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "NUVA is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$15,351,345.73 TVL",
-        "0.1% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/nuva",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:3293",
-      "kind": "protocol",
-      "name": "Gravity Bridge",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 53,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Gravity Bridge is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$5,099,361.76 TVL",
-        "7.46% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/gravity-bridge",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:3938",
-      "kind": "protocol",
-      "name": "Unitus",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 53,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Unitus is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$5,839,518.62 TVL",
-        "0.24% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/unitus",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:6679",
-      "kind": "protocol",
-      "name": "Mansory",
-      "type": "defi",
-      "chain": "BNB Chain",
-      "score": 53,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Mansory is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$5,325,392.82 TVL",
-        "1.76% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/mansory",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:6966",
-      "kind": "protocol",
-      "name": "TurboFlow Perps",
-      "type": "defi",
-      "chain": "BNB Chain",
-      "score": 53,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "TurboFlow Perps is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$6,779,546.83 TVL",
-        "0.38% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/turboflow-perps",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:9392",
-      "kind": "protocol",
-      "name": "Jupiter Vaults",
-      "type": "defi",
-      "chain": "Solana",
-      "score": 53,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Jupiter Vaults is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$3,139,268.36 TVL",
-        "15.32% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/jupiter-vaults",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:3308",
-      "kind": "protocol",
-      "name": "Sablier Lockup",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 52,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Sablier Lockup is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$1,611,863.48 TVL",
-        "8.7% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/sablier-lockup",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:4856",
-      "kind": "protocol",
-      "name": "Harmonix Finance",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 52,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Harmonix Finance is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$4,539,196.16 TVL",
-        "8.17% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/harmonix-finance",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:6077",
-      "kind": "protocol",
-      "name": "Solomon USDv",
-      "type": "defi",
-      "chain": "Solana",
-      "score": 52,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Solomon USDv is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$8,798,776.91 TVL",
-        "0.72% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/solomon-usdv",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:6642",
-      "kind": "protocol",
-      "name": "Privacy Cash",
-      "type": "defi",
-      "chain": "Solana",
-      "score": 52,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Privacy Cash is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$1,735,359.64 TVL",
-        "8.07% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/privacy-cash",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:4975",
-      "kind": "protocol",
-      "name": "AlphaX",
-      "type": "defi",
-      "chain": "BNB Chain",
-      "score": 51,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "AlphaX is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$3,608,812.63 TVL",
-        "1.46% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/alphax",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:4937",
-      "kind": "protocol",
-      "name": "Reya Bridge",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 50,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Reya Bridge is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$3,531,243.47 TVL",
-        "2.92% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/reya-bridge",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:8639",
-      "kind": "protocol",
-      "name": "Kamui Finance",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 50,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Kamui Finance is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$4,272,579.55 TVL",
-        "0.87% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/kamui-finance",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:1664",
-      "kind": "protocol",
-      "name": "LlamaPay",
-      "type": "defi",
-      "chain": "BNB Chain",
-      "score": 49,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "LlamaPay is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$2,135,472.44 TVL",
-        "1.08% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/llamapay",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:3393",
-      "kind": "protocol",
-      "name": "TermFinance Lend",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 49,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "TermFinance Lend is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$3,361,690.55 TVL",
-        "0.19% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/termfinance-lend",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:5946",
-      "kind": "protocol",
-      "name": "TermFinance Vaults",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 49,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "TermFinance Vaults is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$1,703,679.6 TVL",
-        "0.51% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/termfinance-vaults",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:6096",
-      "kind": "protocol",
-      "name": "Nawa Protocol",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 49,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Nawa Protocol is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$3,973,143.73 TVL",
-        "0.15% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/nawa-protocol",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:8165",
-      "kind": "protocol",
-      "name": "Byzanlink RWA Markets",
-      "type": "defi",
-      "chain": "Solana",
-      "score": 49,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Byzanlink RWA Markets is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$2,168,315.59 TVL",
-        "0.24% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/byzanlink-rwa-markets",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:8561",
-      "kind": "protocol",
-      "name": "NaraUSD",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 49,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "NaraUSD is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$3,343,928.7 TVL",
-        "0.07% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/narausd",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:4003",
-      "kind": "protocol",
-      "name": "KUMA Protocol",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 48,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "KUMA Protocol is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$3,016,040.42 TVL",
-        "0.23% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/kuma-protocol",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:123",
-      "kind": "protocol",
-      "name": "dForce Lending",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 47,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "dForce Lending is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$1,080,833.56 TVL",
-        "0.08% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/dforce-lending",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:7496",
-      "kind": "protocol",
-      "name": "Venus Flux",
-      "type": "defi",
-      "chain": "BNB Chain",
-      "score": 47,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Venus Flux is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$1,135,933.8 TVL",
-        "7.71% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/venus-flux",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:7597",
-      "kind": "protocol",
-      "name": "Punks Terminal",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 47,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Punks Terminal is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$1,215,522.59 TVL",
-        "4.4% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/punks-terminal",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:8537",
-      "kind": "protocol",
-      "name": "Presto",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 47,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Presto is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$2,365,793.97 TVL",
-        "0.09% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/presto",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:9271",
-      "kind": "protocol",
-      "name": "Nexus Mutual RWI Vault",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 47,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Nexus Mutual RWI Vault is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$2,056,432.69 TVL",
-        "0.1% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/nexus-mutual-rwi-vault",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:2153",
-      "kind": "protocol",
-      "name": "LUSD ChickenBonds",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 46,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "LUSD ChickenBonds is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$1,496,896.59 TVL",
-        "0.15% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/lusd-chickenbonds",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:4080",
-      "kind": "protocol",
-      "name": "Blueberry",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 46,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Blueberry is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$1,379,280.06 TVL",
-        "0.04% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/blueberry",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:6008",
-      "kind": "protocol",
-      "name": "Decentralized Euro",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 46,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Decentralized Euro is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$1,156,664.31 TVL",
-        "3.92% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/decentralized-euro",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:6733",
-      "kind": "protocol",
-      "name": "Rezerve Lending",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 46,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Rezerve Lending is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$1,501,688.71 TVL",
-        "0.42% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/rezerve-lending",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:8321",
-      "kind": "protocol",
-      "name": "Pascal",
-      "type": "defi",
-      "chain": "Solana",
-      "score": 46,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Pascal is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$1,710,069.99 TVL",
-        "0.05% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/pascal",
-      "observedAt": "2026-11-30T20:42:05.676Z"
-    },
-    {
-      "id": "protocol:6209",
-      "kind": "protocol",
-      "name": "Ouroboros Capital",
-      "type": "defi",
-      "chain": "Ethereum",
-      "score": 45,
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "存在需要进一步核验的风险信号"
-        ]
-      },
-      "summary": "Ouroboros Capital is a growing DeFi protocol with verifiable TVL and yield evidence.",
-      "evidence": [
-        "$1,072,030.21 TVL",
-        "0.17% TVL change over 7 days"
-      ],
-      "sourceUrl": "https://defillama.com/protocol/ouroboros-capital",
-      "observedAt": "2026-11-30T20:42:05.676Z"
+      "sourceUrl": "https://defillama.com/protocol/flokifi-locker",
+      "observedAt": "2026-12-01T13:32:33.634Z"
     }
   ]
 }
